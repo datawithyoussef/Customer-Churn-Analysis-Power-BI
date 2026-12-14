@@ -71,6 +71,7 @@ These findings are correlations, so each action should be tested before a full r
 │   ├── 4-contract-service.png
 │   └── 5-usage-plans.png
 ├── Churn_Analysis.pbix
+├── Churn_Project_Report.pdf
 └── README.md
 ```
 
